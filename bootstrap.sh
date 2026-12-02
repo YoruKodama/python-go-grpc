@@ -14,6 +14,8 @@ sed -i 's/^import api_pb2 as/from . import api_pb2 as/' client/api/api_pb2_grpc.
 go mod tidy
 go build -o bin/dice-server ./server
 mkdir -p logs
-bash certs.sh
+if [[ ! -r certs/server.pem || ! -r certs/client.pem ]]; then
+    bash certs.sh
+fi
 .venv/bin/python manage.py check
 nginx -t -p "$PWD/" -c nginx.conf
