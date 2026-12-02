@@ -1,0 +1,9 @@
+<!doctype html>
+<html lang="ru"><head><meta charset="utf-8"><title>gRPC Dice</title>
+<style>body{font:24px sans-serif;max-width:900px;margin:60px auto;text-align:center}
+button{font:inherit;padding:12px} .dice{font-size:72px}</style></head>
+<body><h1>Python, Go, gRPC и mTLS</h1>
+<p>Напрямую (8443) и через Nginx (9445)</p>
+<p class="dice">{{ first }} {{ sign }} {{ second }}</p>
+<p role="alert">{{ error }}</p>
+<form method="post">{% csrf_token %}<button>Бросить кубики</button></form></body></html>

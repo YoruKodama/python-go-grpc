@@ -1,0 +1,17 @@
+{
+  "CN": "server",
+  "key": {
+    "algo": "ecdsa",
+    "size": 256
+  },
+  "names": [
+    {
+      "C": "RU",
+      "O": "DevOps educational lab"
+    }
+  ],
+  "hosts": [
+    "127.0.0.1",
+    "localhost"
+  ]
+}
